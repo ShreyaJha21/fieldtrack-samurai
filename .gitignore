@@ -1,0 +1,12 @@
+.jobs/
+.venv/
+.local-models/
+__pycache__/
+.env
+kaggle.json
+public/
+node_modules/
+.vercel/
+.env.*
+.setup-temp/
+.fieldtrack-server.*.log
